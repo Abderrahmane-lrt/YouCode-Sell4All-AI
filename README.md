@@ -54,7 +54,7 @@ Avant de pouvoir concevoir ce modèle d'IA, ma mission en tant que Développeur 
 
 1.  **Cloner le dépôt GitHub :**
     ```bash
-    git clone [https://github.com/Abderrahmane-lrt/YouCode-Sell4All-AI.git](https://github.com/Abderrahmane-lrt/YouCode-Sell4All-AI.git)
+    git clone https://github.com/Abderrahmane-lrt/YouCode-Sell4All-AI.git
     cd YouCode-Sell4All-AI
     ```
 

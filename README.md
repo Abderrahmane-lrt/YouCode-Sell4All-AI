@@ -38,7 +38,13 @@ Avant de pouvoir concevoir ce modèle d'IA, ma mission en tant que Développeur 
 
 ---
 
-## 4. Mode d'exécution du projet
+## 4. Difficultés rencontrées et Solutions mises en place
+
+ **Gestion de la persistance de l'état dans Jupyter (Kernel Session) :**
+    * *Difficulté :* Lors des tests sur les cellules de nettoyage, certaines variables restaient stockées en mémoire vive (RAM) même après modification du code, ce qui faussait l'ordre logique d'exécution.
+    * *Solution :* Utilisation de la commande `Kernel > Restart & Run All` pour réinitialiser la mémoire à zéro et s'assurer que le script s'exécute parfaitement (de la cellule 1 à la dernière).
+
+## 5. Mode d'exécution du projet
 
 ### Prérequis
 * Système d'exploitation : Linux (testé sous Fedora Workstation).
@@ -69,8 +75,4 @@ Avant de pouvoir concevoir ce modèle d'IA, ma mission en tant que Développeur 
     ```
     *Cliquez ensuite sur le fichier `.ipynb` pour ouvrir et exécuter les cellules.*
 
-## 5. Difficultés rencontrées et Solutions mises en place
 
- **Gestion de la persistance de l'état dans Jupyter (Kernel Session) :**
-    * *Difficulté :* Lors des tests sur les cellules de nettoyage, certaines variables restaient stockées en mémoire vive (RAM) même après modification du code, ce qui faussait l'ordre logique d'exécution.
-    * *Solution :* Utilisation de la commande `Kernel > Restart & Run All` pour réinitialiser la mémoire à zéro et s'assurer que le script s'exécute parfaitement (de la cellule 1 à la dernière).
